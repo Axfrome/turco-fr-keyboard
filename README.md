@@ -22,12 +22,14 @@ As a developer rooted in **Turkish culture** and living with French standards, I
 * Download the latest `TurcoFR.zip` from the **[Releases](https://github.com/axfrome/TurcoFR/releases)** section.
 * Extract the folder to your computer.
 * Run `setup.exe` and follow the prompts.
+* Then restart your computer.
 
 ### 2. Activation in Windows
 * Open **Settings** > **Time & Language** > **Language & Region**.
 * Click the three dots `...` next to **French (or other language)** and select **Language options**.
 * Under **Keyboards**, click **Add a keyboard**.
 * Search for **"Turco français"** in the list and select it.
+* If necessary, then select and delete your old keyboard layout.
 
 ## ⌨️ Mapping Table
 
