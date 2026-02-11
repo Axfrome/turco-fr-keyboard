@@ -16,8 +16,7 @@ As a developer rooted in **Turkish culture** and living with French standards, I
 ## 🚀 Installation & Activation
 
 ### ⚠️ Before you start (Important)
-1. **Language Requirement:** Ensure that **French (France)** is already installed and activated as an official language in your Windows settings. TurcoFR works as a sub-layout of the French language; it will not function if the French language pack is missing.
-2. **Clean Install:** If you have a previous version of **TurcoFR** installed, go to **Settings > Apps**, uninstall it, and **restart your computer** before proceeding.
+1. **Clean Install:** If you have a previous version of **TurcoFR** installed, go to **Settings > Apps**, uninstall it, and **restart your computer** before proceeding.
 
 ### 1. Installation
 * Download the latest `TurcoFR.zip` from the **[Releases](https://github.com/axfrome/TurcoFR/releases)** section.
@@ -26,14 +25,9 @@ As a developer rooted in **Turkish culture** and living with French standards, I
 
 ### 2. Activation in Windows
 * Open **Settings** > **Time & Language** > **Language & Region**.
-* Click the three dots `...` next to **French** and select **Language options**.
+* Click the three dots `...` next to **French (or other language)** and select **Language options**.
 * Under **Keyboards**, click **Add a keyboard**.
-* Search for **"TurcoFR"** in the list and select it.
-
-### 3. Usage
-* Use the shortcut `Win + Space` to switch to the TurcoFR layout.
-* *Tip: You can remove the default "French AZERTY" to make TurcoFR your permanent default!*
----
+* Search for **"Turco français"** in the list and select it.
 
 ## ⌨️ Mapping Table
 
